@@ -1,6 +1,6 @@
 # Snake Water Gun Wiki
 
-Welcome to the Snake Water Gun Game wiki! This game is a Python-based variation of the classic Rock-Paper-Scissors game. This wiki provides a detailed overview of the project, including gameplay, rules, and setup instructions.
+Welcome to the **Snake Water Gun** Game wiki! This game is a Python-based variation of the classic ***Rock-Paper-Scissors*** game. This wiki provides a detailed overview of the project, including gameplay, rules, and setup instructions.
 
 
 # Table of Contents
@@ -92,19 +92,19 @@ python snake_water_gun.py
 
 ## How the Game Works
 
-1. At the start, the computer randomly selects Snake, Water, or Gun.
+1. At the start, the computer randomly selects **Snake**, **Water**, or **Gun**.
 
 
-2. The player makes their choice by entering S, W, or G.
+2. The player makes their choice by entering **S**, **W**, or **G**.
 
 
 3. The game compares the player’s choice with the computer’s choice to determine the winner of each round:
 
-Win: The player gains +1 point.
+- **Win:** The player gains +1 point.
 
-Lose: The computer gains +1 point.
+- **Lose:** The computer gains +1 point.
 
-Draw: No points are awarded.
+- **Draw:** No points are awarded.
 
 
 
@@ -117,32 +117,33 @@ Draw: No points are awarded.
 
 The game consists of the following main components:
 
-1. Global Variables
 
-powers: List of game items (Snake, Water, Gun).
+**Global Variables**
 
-turns: Number of rounds.
+- ***powers:*** List of game items (Snake, Water, Gun).
 
-player_point and computer_point: Score trackers.
+- ***turns:*** Number of rounds.
 
-
-2. Functions
-
-choices(): Handles the player's and computer's choices.
-
-win(), lost(), and draw(): Handle the scoring and display results for each round.
+- ***player_point*** and ***computer_point***: Score trackers.
 
 
-3. Game Loop
+**Functions**
 
-A while loop that runs for 10 turns.
+- ```choices()```: Handles the player's and computer's choices.
 
-Handles invalid inputs and updates scores after each turn.
+- ```win()```, ```lost()```, and ```draw()```: Handle the scoring and display results for each round.
 
 
-4. Result Declaration
+**Game Loop**
 
-Compares the final scores and declares the winner or a draw.
+- A while loop that runs for 10 turns.
+
+- Handles invalid inputs and updates scores after each turn.
+
+
+**Result Declaration**
+
+- Compares the final scores and declares the winner or a draw.
 
 
 
@@ -150,33 +151,37 @@ Compares the final scores and declares the winner or a draw.
 
 We welcome contributions to enhance the project! Follow these steps to contribute:
 
-1. Fork the Repository: Click the "Fork" button on the GitHub page.
+1. **Fork the Repository**: Click the "Fork" button on the GitHub page.
 
 
-2. Clone the Forked Repository:
+2. **Clone the Forked Repository**:
 
+```bash
 git clone https://github.com/your_username/Snake-Water-Gun.git
+```
 
+3. **Create a New Branch**:
 
-3. Create a New Branch:
-
+```bash
 git checkout -b feature-name
+```
+
+4. **Make Changes**: Add your features or fixes.
 
 
-4. Make Changes: Add your features or fixes.
+5. **Commit Changes**:
 
-
-5. Commit Changes:
-
+```bash
 git commit -m "Add a new feature or fix"
+```
 
+6. **Push Changes**:
 
-6. Push Changes:
-
+```bash
 git push origin feature-name
+```
 
-
-7. Create a Pull Request: Submit your changes for review.
+7. **Create a Pull Request**: Submit your changes for review.
 
 
 
