@@ -5,28 +5,28 @@ Welcome to the **Snake Water Gun** Game wiki! This game is a Python-based variat
 
 # Table of Contents
 
-1. Overview
+1. [Overview](#Overview)
 
 
-2. Gameplay Rules
+2. [Gameplay Rules](#Gameplay-Rules)
 
 
-3. Features
+3. [Features](#Features)
 
 
-4. Setup and Installation
+4. [Setup and Installation](#Setup-and-Installation)
 
 
-5. How the Game Works
+5. [How the Game Works](#How-the-Game-Works)
 
 
-6. Code Walkthrough
+6. [Code Walkthrough](#Code-Walkthrough)
 
 
-7. Contribution Guidelines
+7. [Contribution Guidelines](#Contribution-Guidelines)
 
 
-8. License
+8. [License](#License)
 
 ## Overview
 
