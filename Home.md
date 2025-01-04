@@ -188,4 +188,4 @@ git push origin feature-name
 ## License
 
 This project is licensed under the GNU General Public License v3.0.
-For more information, visit GNU Licenses.
+For more information, visit [GNU License](https://github.com/HarshKumarSaw/Snake-Water-Gun/blob/main/LICENSE).
