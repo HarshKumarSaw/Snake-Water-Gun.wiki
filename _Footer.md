@@ -1,4 +1,4 @@
-## 🎮 Thank You for Visiting the Snake Water Gun Wiki!
+## 🎮 Thank You for Visiting
 
 I hope you enjoy playing and exploring this project as much as I enjoyed creating it. Your feedback, contributions, and support are invaluable to me.
 
