@@ -1,20 +1,20 @@
 ## 📄 Table of Contents
 
-- 🏠 Home
+- 🏠 [Overview](wiki#Overview)
 
-- 🎮 Gameplay Rules
+- 🎮 [Gameplay Rules](wiki#Gameplay-Rules)
 
-- ✨ Features
+- ✨ [Features](wiki#Features)
 
-- ⚙️ Setup and Installation
+- ⚙️ [Setup and Installation](wiki#Setup-and-Installation)
 
-- 🔍 How the Game Works
+- 🔍 [How the Game Works](wiki#How-the-Game-Works)
 
-- 💻 Code Walkthrough
+- 💻 [Code Walkthrough](wiki#Code-Walkthrough)
 
-- 🤝 Contribution Guidelines
+- 🤝 [Contribution Guidelines](wiki#Contribution-Guidelines)
 
-- 📜 License
+- 📜 [License](wiki#License)
 
 
 
@@ -22,11 +22,11 @@
 
 ## 🌟 Useful Links
 
-- Repository
+- [Repository](https://github.com/HarshKumarSaw/Snake-Water-Gun)
 
-- Issues
+- [Issues](https://github.com/HarshKumarSaw/Snake-Water-Gun/issues)
 
-- Pull Requests
+- [Pull Requests](https://github.com/HarshKumarSaw/Snake-Water-Gun/pulls)
 
 
 
@@ -34,8 +34,8 @@
 
 ## 💡 Stay Connected
 
-- Author: Harsh Kumar Saw
+- **Author:** Harsh Kumar Saw
 
-- GitHub Profile: Harsh Kumar Saw
+- **GitHub Profile:** [Harsh Kumar Saw](https://github.com/HarshKumarSaw)
 
-- License: GNU GPL v3.0
+- **License:** GNU GPL v3.0
